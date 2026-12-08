@@ -162,7 +162,7 @@ DocuWare::instance('prod')->pool()->download($cabinetId, $docIds, concurrency: 1
 - Suites: `test` (unit + contract, offline), `test:live` (integration), `test:record` (refresh fixtures).
 
 ### Packaging, versioning, CI
-- SemVer; CI matrix PHP 8.3–8.5 × Laravel 12/13 × prefer-lowest/stable.
+- SemVer; CI matrix PHP 8.5 × Laravel 13 × prefer-lowest/stable.
 - PHPStan **max** + strict, Pint, Rector; `roave/backward-compatibility-check` gates every PR.
 - Auto-generated API reference; keep the `postman:parity` coverage gate.
 - Strict `@internal`; public surface = Facade + Resources + Data + Enums + Exceptions only.

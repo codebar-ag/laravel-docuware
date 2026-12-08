@@ -2,10 +2,20 @@
 
 All notable changes to `laravel-docuware` will be documented in this file.
 
-## Unreleased
+## v14.6.0 - 2026-12-08
 
 ### Breaking
-- PHP 8.4 is no longer supported; PHP 8.5 is required.
+- PHP 8.5 and Laravel 13 are required; older versions are no longer supported. PHP 8.4 support is
+  dropped (`"php": "8.5.*"`); applications on PHP 8.4 stay on v14.5.
+
+### Dependencies
+- `require.php` narrowed from `8.4.*|8.5.*` to `8.5.*`; `illuminate/contracts` and
+  `illuminate/support` stay `^13.0`. No other constraint changed.
+- CI tests PHP 8.5 only; the live DocuWare integration step runs in the PHP 8.5 prefer-stable cell.
+
+## v14.x (up to v14.5.0)
+
+The entries below were released during the v14 line, up to and including v14.5.0.
 
 ### Added
 - `dwtoken` OAuth grant: `ConfigWithDocuWareToken` + `RequestTokenWithDocuWareToken` exchange a

@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-docuware` will be documented in this file.
 
+## Unreleased
+
+- PHP 8.6 and later are supported (`require.php` `^8.5`).
+
 ## v14.6.0 - 2026-12-08
 
 ### Breaking

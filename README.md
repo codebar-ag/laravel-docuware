@@ -55,7 +55,8 @@ You work with **resources** and **immutable data objects** — never raw HTTP.
 
 | Version       | PHP         | Laravel       | DocuWare Cloud |
 |---------------|-------------|---------------|----------------|
-| **v14.6+**    | 8.5.*       | ^13.0         | ✅             |
+| **v14.7+**    | ^8.5 (8.5, 8.6 and later) | ^13.0 | ✅ |
+| v14.6         | 8.5.*       | ^13.0         | ✅             |
 | v14.0–v14.5   | 8.4.* \| 8.5.* | ^13.0      | ✅             |
 | v13           | ^8.3 – ^8.4 | 13.*          | ✅             |
 | v12           | ^8.2 – ^8.4 | 12.*          | ✅             |
@@ -66,7 +67,7 @@ You work with **resources** and **immutable data objects** — never raw HTTP.
 | > v1.2        | ^8.1        | 9.*           | ✅             |
 | < v1.2        | ^8.0        | 8.*           | ✅             |
 
-> The current release is **v14.x**: from **v14.6** on it supports PHP 8.5 and Laravel 13 only. Applications on
+> The current release is **v14.x**: from **v14.6** on it supports PHP 8.5 and Laravel 13 only, and from **v14.7** on PHP 8.6 and later install too. Applications on
 > PHP 8.4 stay on v14.5; Composer picks that version for them automatically.
 
 ### Upgrading to v14.6

@@ -4,6 +4,9 @@ All notable changes to `laravel-docuware` will be documented in this file.
 
 ## Unreleased
 
+### Breaking
+- PHP 8.4 is no longer supported; PHP 8.5 is required.
+
 ### Added
 - `dwtoken` OAuth grant: `ConfigWithDocuWareToken` + `RequestTokenWithDocuWareToken` exchange a
   DocuWare login token for an access token (Postman "3.b Request Token w/ a DocuWare Token").

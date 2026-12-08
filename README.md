@@ -55,7 +55,8 @@ You work with **resources** and **immutable data objects** — never raw HTTP.
 
 | Version       | PHP         | Laravel       | DocuWare Cloud |
 |---------------|-------------|---------------|----------------|
-| **v14**       | ^8.4 – ^8.5 | 13.*          | ✅             |
+| **v15**       | 8.5.*       | 13.*          | ✅             |
+| v14           | ^8.4 – ^8.5 | 13.*          | ✅             |
 | v13           | ^8.3 – ^8.4 | 13.*          | ✅             |
 | v12           | ^8.2 – ^8.4 | 12.*          | ✅             |
 | v11 (alpha)   | ^8.2        | 11.*          | ✅             |
@@ -65,7 +66,7 @@ You work with **resources** and **immutable data objects** — never raw HTTP.
 | > v1.2        | ^8.1        | 9.*           | ✅             |
 | < v1.2        | ^8.0        | 8.*           | ✅             |
 
-> **v14 raises the minimum PHP to 8.4.** Laravel 13 stays the target framework.
+> **v15 requires PHP 8.5** (PHP 8.4 is no longer supported). Laravel 13 stays the target framework.
 
 ## Installation
 
